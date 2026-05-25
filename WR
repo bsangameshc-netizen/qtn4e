@@ -1,0 +1,32 @@
+<html>
+
+<head>
+    <title>my pagination website</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+
+<body style="background-color: lightyellow; padding: 50px;">
+
+    <h1>welcome to my page</h1>
+    <p>please click a button below to see more stuff</p>
+
+    <nav aria-label="Page navigation example">
+        <ul class="pagination" style="margin-top: 50px; margin-left: 20px;">
+            <li class="page-item"><a class="page-link" href="#"
+                    style="background-color: yellow; color: red; font-size: 25px;">
+                    <<< GO BACK</a>
+            </li>
+            <li class="page-item active"><a class="page-link" href="#"
+                    style="background-color: pink; color: black; border: 5px solid purple;">PAGE 1</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="background-color: orange; color: white;">2</a>
+            </li>
+            <li class="page-item"><a class="page-link" href="#"
+                    style="background-color: lightgreen; color: blue; font-style: italic;">three</a></li>
+            <li class="page-item"><a class="page-link" href="#"
+                    style="background-color: cyan; color: darkred; font-weight: bold;">NEXT >>></a></li>
+        </ul>
+    </nav>
+
+</body>
+
+</html>
